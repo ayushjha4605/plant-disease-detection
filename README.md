@@ -44,4 +44,4 @@ Upload a JPG/PNG leaf image and the app returns the predicted class with a confi
 
 ## Author
 
-Ayush Kumar Jha — BS Computer Science & Data Analytics, IIT Patna (Class of 2028).
+Ayush Kumar Jha — Computer Science & Data Analytics, IIT Patna (Class of 2028).
